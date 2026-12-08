@@ -123,15 +123,15 @@ export const chapters: Chapter[] = [
       },
       {
         title: '2.2 Line Segment',
-        content: 'A line segment is the shortest path between two points. It has two definite end points.\n\nIf the end points are A and B, the line segment is written as \\(\\overline{AB}\\) or \\(\\overline{BA}\\). The points A and B are the end points of the segment.\n\nFolding a paper and seeing the crease gives a good everyday model of a line segment. Among all possible routes connecting two points, the line segment is the shortest.'
+        content: 'A line segment is the shortest path between two points. It has two definite end points.\n\nIf the end points are A and B, the line segment is written as AB̅ (or BA̅). The points A and B are the end points of the segment.\n\nFolding a paper and seeing the crease gives a good everyday model of a line segment. Among all possible routes connecting two points, the line segment is the shortest.'
       },
       {
         title: '2.3 Line',
-        content: 'A line is formed when a line segment is extended endlessly in both directions. It has no end points.\n\nA line through points A and B is written as \\(\\overleftrightarrow{AB}\\). Lines are sometimes named with a single lowercase letter such as \\(l\\) or \\(m\\).\n\nAny two distinct points determine exactly one unique line. You cannot draw a complete picture of a line because it goes on forever in both directions.'
+        content: 'A line is formed when a line segment is extended endlessly in both directions. It has no end points.\n\nA line through points A and B is written as AB↔. Lines are sometimes named with a single lowercase letter such as l or m.\n\nAny two distinct points determine exactly one unique line. You cannot draw a complete picture of a line because it goes on forever in both directions.'
       },
       {
         title: '2.4 Ray',
-        content: 'A ray is a part of a line that starts at one point (the starting point or initial point) and goes on forever in one direction.\n\nEveryday models include a beam of light from a lighthouse, a torch beam, or sun rays.\n\nA ray starting at A and passing through P is written as \\(\\overrightarrow{AP}\\). The starting point is always written first. The ray also passes through any point beyond P on the same path.\n\nNote: \\(\\overrightarrow{OA}\\) is not the same as \\(\\overrightarrow{AO}\\) because the starting points are different.'
+        content: 'A ray is a part of a line that starts at one point (the starting point or initial point) and goes on forever in one direction.\n\nEveryday models include a beam of light from a lighthouse, a torch beam, or sun rays.\n\nA ray starting at A and passing through P is written as AP→. The starting point is always written first. The ray also passes through any point beyond P on the same path.\n\nNote: OA→ is not the same as AO→ because the starting points are different.'
       },
       {
         title: '2.5 Angle',
@@ -163,7 +163,7 @@ export const chapters: Chapter[] = [
       },
       {
         title: 'Summary',
-        content: '• A point determines a location and is denoted by a capital letter.\n• A line segment is the shortest distance between two points, denoted \\(\\overline{ST}\\).\n• A line extends a line segment indefinitely in both directions, denoted \\(\\overleftrightarrow{ST}\\) or by a lowercase letter.\n• A ray starts at one point and goes indefinitely in one direction, denoted \\(\\overrightarrow{DP}\\).\n• An angle is formed by two rays from a common vertex. Its size is the amount of rotation needed to turn one arm onto the other.\n• Angles are measured in degrees. One full rotation is 360°.\n• A protractor is used to measure and draw angles accurately.\n• Types: acute (<90°), right (90°), obtuse (90°–180°), straight (180°), reflex (180°–360°).'
+        content: '• A point determines a location and is denoted by a capital letter.\n• A line segment is the shortest distance between two points.\n• A line extends a line segment indefinitely in both directions.\n• A ray starts at one point and goes indefinitely in one direction.\n• An angle is formed by two rays from a common vertex. Its size is the amount of rotation needed to turn one arm onto the other.\n• Angles are measured in degrees. One full rotation is 360°.\n• A protractor is used to measure and draw angles accurately.\n• Types: acute (<90°), right (90°), obtuse (90°–180°), straight (180°), reflex (180°–360°).'
       }
     ],
     questions: [
@@ -329,6 +329,249 @@ export const chapters: Chapter[] = [
         answer: '6174',
         explanation: 'Repeated largest-minus-smallest on 4-digit numbers leads to 6174.',
         difficulty: 'medium',
+        type: 'mcq'
+      }
+    ]
+  },
+  {
+    id: 'data',
+    title: 'Data Handling and Presentation',
+    icon: '📊',
+    description: 'Collecting, organising and presenting data',
+    sections: [
+      {
+        title: 'What is Data?',
+        content: 'Data is any collection of facts, numbers, measures, observations or descriptions that give information. Examples include a list of favourite colours, weights of students, or scores in a game.\n\nWe live in an age of information, so learning to collect, organise, display and interpret data is an important skill.'
+      },
+      {
+        title: '4.1 Collecting and Organising Data',
+        content: 'To find the most popular game in a class, students can survey each classmate and make a list. Counting how many times each response appears (frequency) reveals the answer.\n\nTally marks are a quick way to count while collecting data: four vertical marks and a fifth diagonal mark make a group of five. This makes counting large numbers easier.\n\nOrganising data in tables or arranging numbers in ascending/descending order helps answer questions about the largest, smallest, or most common values.'
+      },
+      {
+        title: '4.2 Pictographs',
+        content: 'A pictograph represents data using pictures or symbols. Each symbol stands for a fixed number of items (e.g. one smiley face = 1 student, or one triangle = 10 children).\n\nPictographs allow us to compare quantities at a glance without reading numbers. Partial symbols can represent fractions of the unit.'
+      }
+    ],
+    questions: [
+      {
+        id: 'd1',
+        question: 'Which of these needs data collection?',
+        options: ['Capital of India', 'Most popular game in class', 'Date of independence', 'None'],
+        answer: 'Most popular game in class',
+        explanation: 'You need to ask classmates to find the most popular game.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'd2',
+        question: 'In tally marks, a group of five is usually shown as:',
+        options: ['Five vertical lines', 'Four vertical lines with a diagonal across them', 'A circle', 'A square'],
+        answer: 'Four vertical lines with a diagonal across them',
+        explanation: 'This is the standard tally grouping for easy counting.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'd3',
+        question: 'In a pictograph where one symbol = 10 children, 3½ symbols represent how many children?',
+        options: ['3', '30', '35', '40'],
+        answer: '35',
+        explanation: '3 × 10 = 30 and half of 10 = 5, total 35.',
+        difficulty: 'medium',
+        type: 'mcq'
+      }
+    ]
+  },
+  {
+    id: 'prime',
+    title: 'Prime Time',
+    icon: '🔢',
+    description: 'Multiples, factors, primes and the Idli-Vada game',
+    sections: [
+      {
+        title: '5.1 Common Multiples and Common Factors',
+        content: 'In the Idli-Vada game, players say “idli” for multiples of 3, “vada” for multiples of 5, and “idli-vada” for common multiples (multiples of both, i.e. multiples of 15).\n\nCommon multiples of two numbers are numbers that are multiples of both.\n\nIn the Jump Jackpot game, the jump sizes that land on a number are exactly the factors of that number. Jump sizes that land on two different numbers are the common factors of those two numbers.'
+      },
+      {
+        title: '5.2 Prime Numbers',
+        content: 'A prime number has exactly two factors: 1 and itself. Examples: 2, 3, 5, 7, 11, 13, …\n\nA composite number has more than two factors. Examples: 4, 6, 8, 9, 10, 12, …\n\nThe number 1 is neither prime nor composite (it has only one factor).\n\nThe Sieve of Eratosthenes is a method to list primes: cross out 1, then cross out multiples of each successive prime. The numbers that remain are primes.\n\n2 is the only even prime number. Twin primes are pairs of primes that differ by 2 (e.g. 3 and 5, 11 and 13, 17 and 19).'
+      }
+    ],
+    questions: [
+      {
+        id: 'pr1',
+        question: 'The first number for which players say “idli-vada” is:',
+        options: ['3', '5', '15', '30'],
+        answer: '15',
+        explanation: '15 is the smallest common multiple of 3 and 5.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'pr2',
+        question: 'Which of these are factors of 24?',
+        options: ['5 and 7', '6 and 8', '9 and 10', '11 and 13'],
+        answer: '6 and 8',
+        explanation: '6×4=24 and 8×3=24. Both divide 24 exactly.',
+        difficulty: 'medium',
+        type: 'mcq'
+      },
+      {
+        id: 'pr3',
+        question: 'Which of these is a prime number?',
+        options: ['1', '9', '15', '17'],
+        answer: '17',
+        explanation: '17 has only two factors: 1 and 17. 1 is neither prime nor composite; 9 and 15 are composite.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'pr4',
+        question: 'How many even prime numbers are there?',
+        options: ['None', '1', '2', 'Many'],
+        answer: '1',
+        explanation: '2 is the only even prime number.',
+        difficulty: 'medium',
+        type: 'mcq'
+      },
+      {
+        id: 'pr5',
+        question: 'The common factors of 14 and 36 are:',
+        options: ['1 and 2', '1, 2 and 7', '2 and 14', '1 only'],
+        answer: '1 and 2',
+        explanation: 'Factors of 14: 1,2,7,14. Factors of 36: 1,2,3,4,6,9,12,18,36. Common: 1,2.',
+        difficulty: 'medium',
+        type: 'mcq'
+      }
+    ]
+  },
+  {
+    id: 'perimeter-area',
+    title: 'Perimeter and Area',
+    icon: '📐',
+    description: 'Measuring boundaries and regions',
+    sections: [
+      {
+        title: '6.1 Perimeter',
+        content: 'The perimeter of a closed plane figure is the total distance around its boundary.\n\nFor a polygon, the perimeter is the sum of the lengths of all its sides.\n\nFormulas:\n• Rectangle: 2 × (length + breadth)\n• Square: 4 × side\n• Triangle: sum of the three sides\n• Equilateral triangle: 3 × side\n• Regular polygon: number of sides × length of one side'
+      },
+      {
+        title: 'Examples and Applications',
+        content: 'Perimeter is used to find the length of fencing, lace, tape or rope needed to go around a shape, or the distance covered in one or more rounds of a track.\n\nWhen a shape is cut and rejoined, the perimeter can change even if the area stays the same. Estimating perimeter and then measuring helps develop spatial sense.'
+      }
+    ],
+    questions: [
+      {
+        id: 'pa1',
+        question: 'A rectangle has length 12 cm and breadth 8 cm. What is its perimeter?',
+        options: ['20 cm', '40 cm', '96 cm', '32 cm'],
+        answer: '40 cm',
+        explanation: '2 × (12 + 8) = 2 × 20 = 40 cm.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'pa2',
+        question: 'Perimeter of a square of side 1 m is:',
+        options: ['1 m', '2 m', '4 m', '8 m'],
+        answer: '4 m',
+        explanation: '4 × 1 m = 4 m.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'pa3',
+        question: 'A triangle has sides 4 cm, 5 cm and 7 cm. What is its perimeter?',
+        options: ['16 cm', '15 cm', '14 cm', '20 cm'],
+        answer: '16 cm',
+        explanation: '4 + 5 + 7 = 16 cm.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'pa4',
+        question: 'The cost of fencing a rectangular park of length 150 m and breadth 120 m at ₹40 per metre is:',
+        options: ['₹10800', '₹21600', '₹5400', '₹18000'],
+        answer: '₹21600',
+        explanation: 'Perimeter = 2×(150+120)=540 m. Cost = 540 × 40 = ₹21600.',
+        difficulty: 'medium',
+        type: 'mcq'
+      }
+    ]
+  },
+  {
+    id: 'fractions',
+    title: 'Fractions',
+    icon: '🍕',
+    description: 'Equal shares and fractional units',
+    sections: [
+      {
+        title: 'Fractional Units',
+        content: 'When one whole is divided into equal parts, each part is a fractional unit.\n\nExamples: 1/2 (half), 1/3 (one-third), 1/4 (one-quarter), etc.\n\nSharing with more people gives a smaller share. For example, if one roti is shared by 2 children each gets 1/2; if shared by 4 children each gets 1/4. Therefore 1/2 > 1/4.\n\nFractions help us describe equal shares of objects such as chikki, fruit, or paper.'
+      }
+    ],
+    questions: [
+      {
+        id: 'f1',
+        question: 'Which is greater: ½ or ¼?',
+        options: ['½', '¼', 'They are equal', 'Cannot say'],
+        answer: '½',
+        explanation: 'When one roti is shared by 2 children each gets ½; when shared by 4 each gets ¼. So ½ > ¼.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'f2',
+        question: 'Three guavas weigh 1 kg together. Each guava weighs roughly:',
+        options: ['⅓ kg', '¼ kg', '½ kg', '1 kg'],
+        answer: '⅓ kg',
+        explanation: '1 kg ÷ 3 = ⅓ kg each.',
+        difficulty: 'medium',
+        type: 'mcq'
+      },
+      {
+        id: 'f3',
+        question: 'If a chocolate is divided into 8 equal parts, each part is:',
+        options: ['1/4', '1/8', '8/1', '1/2'],
+        answer: '1/8',
+        explanation: 'Each equal part of a whole divided into 8 is one-eighth.',
+        difficulty: 'easy',
+        type: 'mcq'
+      }
+    ]
+  },
+  {
+    id: 'constructions',
+    title: 'Playing with Constructions',
+    icon: '✏️',
+    description: 'Drawing with ruler and compass',
+    sections: [
+      {
+        title: 'Using a Compass',
+        content: 'A compass is used to draw circles and arcs. The fixed point (needle) is the centre, and the distance to the pencil is the radius.\n\nAll points on a circle are at the same distance (the radius) from the centre.\n\nA ruler (straightedge) is used to draw straight line segments.\n\nThese tools allow precise geometric constructions and artistic patterns.'
+      },
+      {
+        title: 'Basic Constructions',
+        content: 'Common constructions include:\n• Drawing a circle of a given radius\n• Copying a line segment\n• Constructing perpendiculars and parallels\n• Drawing regular shapes and decorative patterns\n\nCareful use of the compass and ruler develops accuracy and spatial reasoning.'
+      }
+    ],
+    questions: [
+      {
+        id: 'c1',
+        question: 'All points on a circle are at the same distance from the:',
+        options: ['Any point', 'Centre', 'Edge', 'Radius'],
+        answer: 'Centre',
+        explanation: 'The distance from the centre to any point on the circle is the radius.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'c2',
+        question: 'The fixed point of a compass when drawing a circle is called the:',
+        options: ['Radius', 'Centre', 'Diameter', 'Circumference'],
+        answer: 'Centre',
+        explanation: 'The needle of the compass is fixed at the centre.',
+        difficulty: 'easy',
         type: 'mcq'
       }
     ]
