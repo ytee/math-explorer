@@ -24,30 +24,22 @@ A small, extensible Vite + React + TypeScript website for teaching and practicin
 ## Getting Started
 
 ```bash
-cd math-learning
+git clone https://github.com/ytee/math-explorer.git
+cd math-explorer
 npm install
 npm run dev
 ```
 
 Open http://localhost:5173
 
-## Build for deployment
+## Deploy to Netlify
 
-```bash
-npm run build
-```
+The repo includes a `netlify.toml` that sets:
+- Build command: `npm run build`
+- Publish directory: `dist`
+- Node version: 20
 
-The `dist/` folder can be deployed directly to **Vercel** or **Netlify**:
-
-### Vercel
-1. Push the folder to a GitHub repo
-2. Import the repo on vercel.com
-3. Framework preset: Vite
-4. Deploy
-
-### Netlify
-1. Drag & drop the `dist` folder on netlify.com, **or**
-2. Connect the GitHub repo (build command: `npm run build`, publish directory: `dist`)
+Just connect the GitHub repo on Netlify and deploy. No extra configuration needed.
 
 ## Extending the app
 - Add new chapters in `src/data/chapters.ts`
