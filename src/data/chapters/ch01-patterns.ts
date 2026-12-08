@@ -108,5 +108,68 @@ export const patterns: Chapter = {
         difficulty: 'medium',
         type: 'mcq'
       }
+    
+      ,
+      {
+        id: 'p9',
+        question: 'What are the next three Virahānka (Fibonacci-like) numbers after 1, 2, 3, 5, 8, 13?',
+        answer: '21, 34, 55',
+        explanation: 'Each number is the sum of the two before it: 13+8=21, 21+13=34, 34+21=55.',
+        difficulty: 'medium',
+        type: 'short'
+      },
+      {
+        id: 'p10',
+        question: 'The sequence 1, 4, 9, 16, 25, ... consists of:',
+        options: ['Triangular numbers', 'Square numbers', 'Cube numbers', 'Powers of 2'],
+        answer: 'Square numbers',
+        explanation: 'These are 1², 2², 3², 4², 5², ...',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'p11',
+        question: 'How many sides does the 5th regular polygon in the sequence starting from a triangle have?',
+        options: ['5', '6', '7', '8'],
+        answer: '7',
+        explanation: 'Triangle (3), quadrilateral (4), pentagon (5), hexagon (6), heptagon (7).',
+        difficulty: 'medium',
+        type: 'mcq'
+      },
+      {
+        id: 'p12',
+        question: 'Powers of 2: 1, 2, 4, 8, 16, 32, ... What is the 8th term?',
+        answer: '128',
+        explanation: '2⁷ = 128 (starting from 2⁰ = 1 as the first term).',
+        difficulty: 'medium',
+        type: 'short'
+      },
+      {
+        id: 'p13',
+        question: 'Why do mathematicians study patterns in numbers?',
+        options: ['Only for fun', 'To understand why they occur and apply the ideas elsewhere', 'Because numbers are random', 'To avoid shapes'],
+        answer: 'To understand why they occur and apply the ideas elsewhere',
+        explanation: 'Finding the reason behind a pattern allows it to be used in many other situations.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'p14',
+        question: 'Triangular numbers can be visualised as dots arranged in the shape of:',
+        options: ['A square', 'A triangle', 'A circle', 'A cube'],
+        answer: 'A triangle',
+        explanation: 'The name comes from the triangular arrangement of dots.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'p15',
+        question: 'The sum of the first n counting numbers is the nth triangular number. What is the 7th triangular number?',
+        answer: '28',
+        explanation: '1+2+3+4+5+6+7 = 28.',
+        difficulty: 'medium',
+        type: 'short'
+      }
+
     ]
   }

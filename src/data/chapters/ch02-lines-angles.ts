@@ -146,5 +146,70 @@ export const lines_angles: Chapter = {
         difficulty: 'easy',
         type: 'mcq'
       }
+    
+      ,
+      {
+        id: 'la12',
+        question: 'An angle greater than 0° and less than 90° is called:',
+        options: ['Obtuse', 'Acute', 'Right', 'Reflex'],
+        answer: 'Acute',
+        explanation: 'Acute angles are smaller than a right angle.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'la13',
+        question: 'How many degrees are there in a straight angle?',
+        options: ['90°', '180°', '270°', '360°'],
+        answer: '180°',
+        explanation: 'A straight angle is a half-turn.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'la14',
+        question: 'The hands of a clock at 3 o’clock form what type of angle?',
+        options: ['Acute', 'Right', 'Obtuse', 'Straight'],
+        answer: 'Right',
+        explanation: 'They form a perfect 90° angle.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'la15',
+        question: 'A reflex angle measures:',
+        options: ['Less than 90°', 'Between 90° and 180°', 'Between 180° and 360°', 'Exactly 90°'],
+        answer: 'Between 180° and 360°',
+        explanation: 'Reflex angles are greater than a straight angle but less than a full turn.',
+        difficulty: 'medium',
+        type: 'mcq'
+      },
+      {
+        id: 'la16',
+        question: 'Two rays that form an angle are called its:',
+        options: ['Vertices', 'Arms or sides', 'Bases', 'Diagonals'],
+        answer: 'Arms or sides',
+        explanation: 'The two rays starting from the vertex are the arms of the angle.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'la17',
+        question: 'To measure an angle with a protractor, you place the centre of the protractor on the:',
+        options: ['Any point', 'Vertex of the angle', 'End of one arm', 'Middle of one arm'],
+        answer: 'Vertex of the angle',
+        explanation: 'The vertex is the common starting point of the two rays.',
+        difficulty: 'easy',
+        type: 'mcq'
+      },
+      {
+        id: 'la18',
+        question: 'Adjacent angles on a straight line add up to:',
+        answer: '180°',
+        explanation: 'They form a straight angle together.',
+        difficulty: 'medium',
+        type: 'short'
+      }
+
     ]
   }
